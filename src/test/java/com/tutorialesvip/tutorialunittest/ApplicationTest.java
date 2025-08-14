@@ -9,6 +9,6 @@ class ApplicationTest {
 
     @Test
     void main() {
-        Application.main(new String[] {});
+        Application.main(new String[]{});
     }
 }
